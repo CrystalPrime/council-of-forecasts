@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/banner.png" alt="Council of Forecasts — multi-agent time series forecasting" width="100%">
+</p>
+
 ![Python](https://img.shields.io/badge/Python-3.10+-blue?logo=python)
 ![LangGraph](https://img.shields.io/badge/LangGraph-Orchestration-blueviolet?logo=langchain)
 ![LangChain](https://img.shields.io/badge/LangChain-Agents-green?logo=langchain)
