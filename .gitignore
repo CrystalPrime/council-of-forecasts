@@ -6,3 +6,7 @@ venv/
 data/*.csv
 data/*.xlsx
 !data/sample_*.csv
+
+# Real/personal data must never be committed
+*.xlsx
+*.xls
